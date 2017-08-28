@@ -33,32 +33,23 @@
 
 #### 강의 노트 
 
-[강의 1 - 강의 소개]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec1_Intro.pdf)
+[강의 1 - 강의 소개](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec1_Intro.pdf)
 
-[강의 2 - 그래픽스 소개]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+[강의 2 - 그래픽스 소개](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
 
-[강의 3 - OpenGL 실습 시작]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
+[강의 3 - OpenGL 실습 시작](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
-[강의 4 - 변환]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+[강의 4 - 변환](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
-[강의 5 - 카메라]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
+[강의 5 - 카메라](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
 
-[강의 6 - 조명 1]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
+[강의 6 - 조명 1](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
 
-[강의 7 - 조명 2]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
+[강의 7 - 조명 2](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
 
-[강의 8 - 텍스처]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec8_textureA.pdf)
+[강의 8 - 텍스처](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec8_textureA.pdf)
 
-[강의 9 - 다중 텍스처]
-(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec9_multitexture.pdf)
+[강의 9 - 다중 텍스처](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec9_multitexture.pdf)
 
 ----------------
 

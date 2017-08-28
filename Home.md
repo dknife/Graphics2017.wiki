@@ -1,0 +1,72 @@
+<h2><a href="https://github.com/dknife/dknife.github.io/wiki">강영민 홈페이지로 돌아가기</a></h2>
+
+###2017-2학기 동명대학교 게임공학과
+
+### 3D 그래픽스 프로그래밍 (2017학년도 2학기)
+--------------------------------
+
+수업의 목표: 게임과 3차원 콘텐츠 제작에 필요한 그래픽스 관련 지식을 이해하고 OpenGL을 이용하여 구현한다.
+
+[[성적확인]]
+
+#### 강의 교재
+
+게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
+
+
+#### 과제
+
+과제 1: 
+
+------------------
+
+#### 기말고사 
+
+
+#### 실습
+
+[실습 1-1]
+()
+
+
+-----------------------
+
+#### 강의 노트 
+
+[강의 1 - 강의 소개]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec1_Intro.pdf)
+
+[강의 2 - 그래픽스 소개]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+
+[강의 3 - OpenGL 실습 시작]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
+
+[강의 4 - 변환]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+
+[강의 5 - 카메라]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
+
+[강의 6 - 조명 1]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
+
+[강의 7 - 조명 2]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
+
+[강의 8 - 텍스처]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec8_textureA.pdf)
+
+[강의 9 - 다중 텍스처]
+(https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec9_multitexture.pdf)
+
+----------------
+
+
+#### 수시평가
+
+
+
+
+
+

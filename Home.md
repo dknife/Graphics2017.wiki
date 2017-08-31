@@ -7,6 +7,8 @@
 
 수업의 목표: 게임과 3차원 콘텐츠 제작에 필요한 그래픽스 관련 지식을 이해하고 OpenGL을 이용하여 구현한다.
 
+### 실습 환경
+[Python](https://www.python.org/downloads/)
 
 [[성적확인]]
 

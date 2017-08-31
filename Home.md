@@ -15,7 +15,7 @@
 
 [pyOpenGL] py -m pip install pyOpenGL
 
-[GLUT] glut32.lib >> C:\Windows\SystemWoW64
+[GLUT] glut32.lib >> C:\Windows\SysWoW64
 
 #### [[성적확인]]
 

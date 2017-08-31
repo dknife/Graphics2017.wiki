@@ -9,9 +9,9 @@
 
 #### 실습 환경
 
-[Python](https://www.python.org/downloads/)
+[Python](https://www.python.org/downloads/) download and install
 
-[PyCharm IDE](https://www.jetbrains.com/pycharm/download/#section=windows)
+[PyCharm IDE](https://www.jetbrains.com/pycharm/download/#section=windows) download and install
 
 [pyOpenGL] py -m pip install pyOpenGL
 

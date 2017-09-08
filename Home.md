@@ -35,11 +35,19 @@
 
 #### 실습
 
+##### 실습 1
+
 [[실습 1-1 pyOpenGL 실행 테스트|2017Graphics00_pyOpenGL_start]]
+
+##### 실습 2
 
 [[실습 2-1 python 기초 1 (변수, if, for)|2017Graphics02_python1]]
 
 [[실습 2-2 python 기초 2 (함수, 다중반환)|2017Graphics02_python2]]
+
+##### 실습 3
+
+[[실습 3-1 glut로 윈도 생성|2017Graphics03_glutWindow]]
 
 
 

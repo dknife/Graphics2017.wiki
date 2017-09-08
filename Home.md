@@ -35,7 +35,9 @@
 
 #### 실습
 
-[[실습 1-1|2017Graphics00_pyOpenGL_start]]
+[[실습 1-1 pyOpenGL 실행 테스트|2017Graphics00_pyOpenGL_start]]
+
+[[실습 2-1 python 기초 1|2017Graphics02_python1]]
 
 
 

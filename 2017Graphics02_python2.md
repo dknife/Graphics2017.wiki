@@ -16,6 +16,10 @@ def bitbyeon (mit, nop) :
 mitbyeon = 1
 nopi = 1
 bit, angle = bitbyeon(mitbyeon, nopi)
-print(mitbyeon, nopi, "=>", bit, angle)
+print("밑변, 높이 = ", mitbyeon, nopi, "=> 빗변", bit, ", 각도 =", angle)
 
+```
+
+```
+밑변, 높이 =  1 1 => 빗변 1.4142135623730951 , 각도 = 0.7853981633974483
 ```

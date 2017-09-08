@@ -1,5 +1,6 @@
 ``` python
 
+
 # variables
 a = 4
 b = 3
@@ -11,10 +12,11 @@ b = 2.5
 print(a+b)
 
 # if - else
-number = 12
-if (number%2 == 0):
-    print(number, "는 짝수")
-    print("even")
+number = 8
+if number%2 is 0 and number>10:
+    print(number, "는 10보다 큰 짝수")
+elif number%2 is 0 :
+    print(number, "는 10보다 작거나 같은 짝수")
 else :
     print(number, "는 홀수")
     print("odd")

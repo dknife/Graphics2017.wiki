@@ -37,7 +37,9 @@
 
 [[실습 1-1 pyOpenGL 실행 테스트|2017Graphics00_pyOpenGL_start]]
 
-[[실습 2-1 python 기초 1|2017Graphics02_python1]]
+[[실습 2-1 python 기초 1 (변수, if, for)|2017Graphics02_python1]]
+
+[[실습 2-2 python 기초 2 (함수, 다중반환)|2017Graphics02_python2]]
 
 
 

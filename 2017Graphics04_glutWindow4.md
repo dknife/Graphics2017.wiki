@@ -28,6 +28,9 @@ glutInitWindowSize(512,512)
 glutInitWindowPosition(512,0)
 glutCreateWindow(b"Test Window")
 
+myDraw.myGLInit()
+
+
 # register callbacks
 glutDisplayFunc(disp)
 glutIdleFunc(disp)
@@ -46,8 +49,12 @@ from OpenGL.GLUT import *
 
 import math
 
-def drawMyCircle(time) :
+def myGLInit() :
     glLineWidth(4)
+    glClearColor(0, 0.5, 0.5, 0)
+
+
+def drawMyCircle(time) :
 
     # a Circle
     angle = 0.0
@@ -67,5 +74,6 @@ def drawMyCircle(time) :
 
     glVertex2f(math.cos(time), math.sin(time))
     glEnd()
+
 
 ```

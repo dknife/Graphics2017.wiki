@@ -64,7 +64,7 @@ def myGLInit() :
     glClearColor(0, 0.5, 0.5, 0)
 
 
-def drawMyCircle(time) :
+def drawMyCircle(time, zVal) :
 
     # a Circle
     angle = 0.0
@@ -73,16 +73,16 @@ def drawMyCircle(time) :
     glBegin(GL_LINE_LOOP)
     for i in range(0, 100):
         angle += angleStep
-        glVertex2f(math.cos(angle), math.sin(angle))
+        glVertex3f(math.cos(angle), math.sin(angle), zVal)
     glEnd()
 
     # a Rotating Line
     glBegin(GL_LINES)
     glColor(1, 1, 0)
-    glVertex2f(0, 0)
+    glVertex3f(0, 0, zVal)
     glColor(0, 1, 0)
 
-    glVertex2f(math.cos(time), math.sin(time))
+    glVertex3f(math.cos(time), math.sin(time), zVal)
     glEnd()
 
 

@@ -56,7 +56,7 @@
 
 [[실습 4-1 glut로 윈도 생성 복습|2017Graphics04_glutWindow2]]
 
-
+[[실습 4-2 콜백 등록, 버퍼 클리어|2017Graphics04_glutWindow3]]
 
 -----------------------
 

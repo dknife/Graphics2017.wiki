@@ -70,6 +70,8 @@
 
 [[실습 5-2 변환 연습|2017Graphics05_ManyXlateAndRots]]
 
+[[실습 5-3 스케일 포함|2017Graphics05_Scale]]
+
 
 
 -----------------------

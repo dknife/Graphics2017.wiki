@@ -68,6 +68,8 @@
 
 [[실습 5-1 변환 기초|2017Graphics05_TransformBasic]]
 
+[[실습 5-2 변환 연습|2017Graphics05_ManyXlateAndRots]]
+
 
 
 -----------------------

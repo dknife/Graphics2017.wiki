@@ -83,6 +83,9 @@
 
 [[실습 6-2 계층적 모델 - 태양계 완성|2017Graphics06_SolarSystemCompleted]]
 
+[[실습 6-3 박스를 그리기 위한 기본 코드|2017Graphics06_boxBasic]]
+
+
 
 
 -----------------------

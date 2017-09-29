@@ -77,9 +77,13 @@
 [[실습 5-4 계층적 모델 시작|2017Graphics05_Hierarchy]]
 
 
-##### 실습 6
+##### 실습 6 계층적 모델링
 
-[[실습 6-1 계층적 모델 - 태양계|2017Graphics06_SolarSystem]]
+[[실습 6-1 계층적 모델 - 태양계 시작|2017Graphics06_SolarSystem]]
+
+[[실습 6-2 계층적 모델 - 태양계 완성|2017Graphics06_SolarSystemCompleted]]
+
+
 
 -----------------------
 

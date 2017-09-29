@@ -11,7 +11,7 @@ angle = 0.0
 
 def drawRect() :
 
-    glBegin(GL_QUADS)
+    glBegin(GL_LINE_LOOP)
     glVertex2f(-1, 1)
     glVertex2f(-1,-1)
     glVertex2f( 1,-1)

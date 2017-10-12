@@ -82,6 +82,8 @@
 
 ##### 실습 6 계층적 모델링
 
+<img src=https://github.com/dknife/Graphics2017/blob/master/images/solar.JPG height=150>
+
 [[실습 6-1 계층적 모델 - 태양계 시작|2017Graphics06_SolarSystem]]
 
 [[실습 6-2 계층적 모델 - 태양계 완성|2017Graphics06_SolarSystemCompleted]]

@@ -117,6 +117,7 @@
 
 [[ 실습 9-3 조명 테스트 - 집중광원|2017Graphics09_spotLight]]
 
+[[ 실습 9-4 조명 테스트 - 집중광원 쇼|2017Graphics09_spotLightShow]]
 
 #### 강의 노트 
 

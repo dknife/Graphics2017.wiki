@@ -12,7 +12,6 @@ Md = [1,1,0,1]
 Ms = [1,1,1,1]
 shininess = [127.0]
 
-t = 0
 
 def LightSet():
     glLightfv(GL_LIGHT0, GL_DIFFUSE, Ld)
@@ -21,10 +20,7 @@ def LightSet():
     glMaterialfv(GL_FRONT, GL_SPECULAR, Ms)
     glMaterialfv(GL_FRONT, GL_SHININESS, shininess)
 
-def LightPosition(t):
-    #t = 0.5
-    #Lp[0] = 5.0*math.sin(t)
-    #Lp[1] = 5.0*math.cos(t)
+def LightPosition():    
     glLightfv(GL_LIGHT0, GL_POSITION, Lp)
 
 def glInit() :
@@ -36,19 +32,17 @@ def glInit() :
 
 
 def disp() :
-    global t
+    
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
     # CAMERA
     glMatrixMode(GL_PROJECTION)
     glLoadIdentity()
-    #gluPerspective(60, 1.0, 0.1, 1000)
     glOrtho(-6,6,-6,6, -100,100)
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()
     gluLookAt(0,0,10, 0,0,0, 0,1,0)
 
-    t+= 0.01
-    LightPosition(t)
+    LightPosition()
     # OBJECTS
     for x in range(-5, 6) :
         for y in range(-5, 6) :

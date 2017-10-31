@@ -108,7 +108,7 @@
 
 [[실습 8-2 조명 적용 2|2017Graphics08_Light2]]
 
------------------------
+
 ##### 실습 9 조명 2
 
 [[ 실습 9-1 조명 테스트 기본코드|2017Graphics09_LightBase]]
@@ -118,6 +118,17 @@
 [[ 실습 9-3 조명 테스트 - 집중광원|2017Graphics09_spotLight]]
 
 [[ 실습 9-4 조명 테스트 - 집중광원 쇼|2017Graphics09_spotLightShow]]
+
+-----------------------
+
+##### 강의 예정
+
+[[ 메시 로딩 |2017Graphics_meshBasic]]
+
+[[ 텍스처 로딩 | 2017Graphics_textureBasic]] : PIL project가 중단되어 Pillow (PIL fork) 설치 
+
+
+
 
 #### 강의 노트 
 

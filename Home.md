@@ -126,6 +126,8 @@
 
 [[ 실습 10-2 법선 벡터를 계산하는 조명 예제|2017Graphics10_LightAndNormal2]]
 
+[[ 실습 10-3 MeshLoader|2017Graphics10_meshLoader]]
+
 -----------------------
 
 ##### 강의 예정

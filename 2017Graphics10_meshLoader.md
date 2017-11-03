@@ -114,3 +114,18 @@ glutIdleFunc(display)
 # enter main-loop
 glutMainLoop()
 ```
+
+#### testMesh.txt
+
+```
+4
+    0  1 0
+    -1 0 0
+    0  0 1
+    1  0 0
+4
+    0 1 2
+    0 2 3
+    0 3 1
+    2 3 1
+```

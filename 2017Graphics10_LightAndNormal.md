@@ -18,6 +18,7 @@ shininess = [120]
 def GLinit() :
 
     glClearColor(0,0,1,0)
+    glEnable(GL_DEPTH_TEST)
     glEnable(GL_LIGHTING)
     glEnable(GL_LIGHT0)
     glLightfv(GL_LIGHT0, GL_DIFFUSE, Ld)
@@ -29,7 +30,7 @@ def GLinit() :
 
 # display callback
 def display() :
-    glClear(GL_COLOR_BUFFER_BIT)
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
 
     # CAMERA SETTING
     glMatrixMode(GL_PROJECTION)

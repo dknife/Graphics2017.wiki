@@ -128,6 +128,8 @@
 
 [[ 실습 10-3 MeshLoader|2017Graphics10_meshLoader]]
 
+<a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/cloth.txt">옷 모델 메시</a>
+
 -----------------------
 
 ##### 강의 예정

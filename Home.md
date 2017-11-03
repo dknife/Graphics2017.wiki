@@ -126,7 +126,9 @@
 
 [[ 실습 10-2 법선 벡터를 계산하는 조명 예제|2017Graphics10_LightAndNormal2]]
 
-[[ 실습 10-3 MeshLoader|2017Graphics10_meshLoader]]
+[[ 실습 10-3 MeshLoader 선으로 그리기|2017Graphics10_meshLoader]]
+
+[[ 실습 10-4 MeshLoader 면으로 그리기|2017Graphics10_meshLoader2]]
 
 <a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/cloth.txt">옷 모델 메시</a>
 

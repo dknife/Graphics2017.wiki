@@ -12,18 +12,6 @@ def loadImage(imageName) :
     img_data = np.array(list(img.getdata()), np.uint8)
     return img.size[0], img.size[1], img_data
 
-#### create my own image
-myImage = [
-    [[0, 0, 255],[0, 0, 255],[0, 0, 255],[0, 0, 255]],
-    [[255, 255, 0],[0, 0, 0],[0, 0, 0],[0, 255, 0]],
-    [[255, 255, 0],[0, 0, 0],[0, 0, 0],[0, 255, 0]],
-    [[255, 0, 0],[255, 0, 0],[255, 0, 0],[255, 0, 0]]
-    ]
-
-imgW = len(myImage[0])
-imgH = len(myImage)
-
-
 imgW, imgH, myImage = loadImage("monkey.jpg")
 
 print(imgW, imgH)

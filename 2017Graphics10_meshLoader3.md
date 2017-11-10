@@ -24,7 +24,7 @@ t = 0
 # initialization
 def GLinit() :
 
-    glClearColor(0,0,1,0)
+    glClearColor(0,0,0,0)
     glEnable(GL_COLOR_MATERIAL)
     glEnable(GL_DEPTH_TEST)
     glEnable(GL_LIGHTING)
@@ -55,14 +55,11 @@ def loadMesh(filename):
         faces = [[0,0,0] for idx in range(nF)]
         for i in range(0, nF) :
             faces[i][0], faces[i][1], faces[i][2] = [int(x) for x in next(mesh).split()]
-            Normal = computeNormal(
-                verts[faces[i][0]],
-                verts[faces[i][1]],
-                verts[faces[i][2]])
+            Normal = computeNormal(verts[faces[i][0]],verts[faces[i][1]],verts[faces[i][2]])
 
-            normals[faces[i][0]] = normals[faces[i][0]] + Normal
-            normals[faces[i][1]] = normals[faces[i][1]] + Normal
-            normals[faces[i][2]] = normals[faces[i][2]] + Normal
+            for points in range(3) :
+                normals[faces[i][points]] = normals[faces[i][points]] + Normal
+
 
         for i in range(0, nV):
             len = np.linalg.norm(normals[i])
@@ -114,13 +111,14 @@ def display() :
     glLightfv(GL_LIGHT0, GL_POSITION, [math.sin(t),1,0,0])
 
 
-    glColor3f(1,0.5, 0.0)
+    glColor3f(1,0.8, 0.9)
+    shininess = [5]
+    glMaterialfv(GL_FRONT, GL_SHININESS, shininess)
     drawMesh(V1, N1, F1)
     glColor3f(0,0,1)
+    shininess = [127]
+    glMaterialfv(GL_FRONT, GL_SHININESS, shininess)
     drawMesh(V2, N2, F2)
-
-
-
 
     glFlush()
 

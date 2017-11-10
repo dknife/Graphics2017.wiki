@@ -136,6 +136,9 @@
 
 <a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/complex.txt">마네킹 메시</a>
 
+[[ 실습 11-4 MeshLoader 부드러운 표면 그리기|2017Graphics10_meshLoader3]]
+
+
 -----------------------
 
 ##### 강의 예정

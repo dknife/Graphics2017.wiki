@@ -152,6 +152,8 @@
 
 [[ 실습 13-2 glGenTextures와 glBindTexture로 두 개의 텍스처 사용|2017Graphics13_MultipleTEXTURE2]]
 
+[[ 실습 13-3 주전자 객체에 텍스처 적용|2017Graphics13_MultipleTEXTURE3]]
+
 -----------------------
 
 ##### 강의 예정

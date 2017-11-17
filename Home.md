@@ -150,6 +150,8 @@
 
 [[ 실습 13-1 두 개의 텍스처를 읽어 사용하는 단순한 방법|2017Graphics13_MultipleTEXTURE1]]
 
+[[ 실습 13-2 glGenTextures와 glBindTexture로 두 개의 텍스처 사용|2017Graphics13_MultipleTEXTURE2]]
+
 -----------------------
 
 ##### 강의 예정

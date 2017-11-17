@@ -4,6 +4,7 @@ from OpenGL.GLUT import *
 from OpenGL.GL import *
 from OpenGL.GLU import *
 
+# install Pillow package, then you can use PIL
 from PIL import Image
 import numpy as np
 

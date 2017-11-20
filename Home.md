@@ -158,7 +158,7 @@
 
 -----------------------
 
-##### 강의 예정
+##### 강의 참고 자료
 
 <img src="https://github.com/dknife/Graphics2017/blob/master/images/shader.JPG" height=150>
 [[쉐이더 프로그래밍|2017Graphics_glslExample]]<br>

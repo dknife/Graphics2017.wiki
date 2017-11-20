@@ -161,11 +161,11 @@
 ##### 강의 예정
 
 <img src="https://github.com/dknife/Graphics2017/blob/master/images/shader.JPG" height=150>
-[[쉐이더 프로그래밍|2017Graphics_glslExample]]
+[[쉐이더 프로그래밍|2017Graphics_glslExample]]<br>
 
 
 <img src="https://github.com/dknife/Graphics2017/blob/master/images/mesh.JPG" height=150>
-[[ 메시 로딩 |2017Graphics_meshBasic]]
+[[ 메시 로딩 |2017Graphics_meshBasic]]<br>
 
 
 <img src="https://github.com/dknife/Graphics2017/blob/master/images/texture.JPG" height=150>

@@ -163,6 +163,8 @@
 <img src="https://github.com/dknife/Graphics2017/blob/master/images/shader.JPG" height=150>
 [[쉐이더 프로그래밍|2017Graphics_glslExample]]<br>
 
+<a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/cloth.txt">옷 모델 메시</a>
+<a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/complex.txt">마네킹 메시</a>
 
 <img src="https://github.com/dknife/Graphics2017/blob/master/images/mesh.JPG" height=150>
 [[ 메시 로딩 |2017Graphics_meshBasic]]<br>

@@ -33,6 +33,10 @@ def disp() :
     glTranslatef(10,0,0)
     glutSolidSphere(2, 20,20)
 
+    glAccum(GL_MULT, 0.99)
+    glAccum(GL_ACCUM, 0.01)
+    glAccum(GL_RETURN, 2.0)
+
     glFlush()
 
 

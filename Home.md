@@ -158,7 +158,9 @@
 
 ##### 이중 텍스처
 
-[[ 실습 14-1 멀티텍스처|2017Graphics14_MultiTEXTURE]]
+[[ 실습 14-1 멀티텍스처 1|2017Graphics14_MultiTEXTURE]]
+
+[[ 실습 14-2 멀티텍스처 2|2017Graphics14_MultiTEXTURE2]]
 
 ##### ACCUM 버퍼 사용
 

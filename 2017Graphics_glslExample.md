@@ -70,8 +70,8 @@ def loadMesh(filename):
 
     return verts, faces, normals
 
-V1, F1, N1 = loadMesh("complex.txt")
-V2, F2, N2 = loadMesh("cloth.txt")
+V1, F1, N1 = loadMesh("human.txt")
+V2, F2, N2 = loadMesh("TestMesh.txt")
 
 def flatten(x) :
     flattenArray = []
@@ -169,9 +169,9 @@ def display() :
     if buffers2 is None :
         buffers2 = create_vbo(vertices2, normals2, faces2)
 
-    glColor3f(1,1.0, 0.0)
+    glColor3f(1,0.7, 0.7)
     drawMeshWithShader(buffers1, faces)
-    glColor3f(1.0, 0.7, 0.7)
+    glColor3f(0.0, 0.7, 1.0)
     glPushMatrix()
     glScalef(1.02,1.0,1.02)
     drawMeshWithShader(buffers2, faces2)
@@ -220,7 +220,6 @@ def printOpenGLError():
         # sys.exit()
 
 
-
 class Shader(object):
     def __init__(self):
         self.initShader('''
@@ -253,12 +252,11 @@ void main (void)
    
    // calculate Specular Term:
    vec4 Ispec = gl_FrontLightProduct[0].specular 
-                * pow(max(dot(R,E),0.0),10.3*gl_FrontMaterial.shininess);
+                * pow(max(dot(R,E),0.0),30.3*gl_FrontMaterial.shininess);
    Ispec = clamp(Ispec, 0.0, 1.0); 
    // write Total Color:  
    gl_FragColor = gl_FrontLightModelProduct.sceneColor + Iamb + Idiff + Ispec;     
 }
-  
         ''')
 
     def initShader(self, vertex_shader_source, fragment_shader_source):

@@ -168,6 +168,15 @@
 
 [[ 실습 15-2 카메라 초점|2017Graphics15_outFocus]]
 
+##### Blending
+
+[[ 실습 16-1 간단한 블렌딩|2017Graphics16_simpleblend]]
+
+[[ 실습 16-2 투명한 입체|2017Graphics16_transparentvolume]]
+
+[[ 실습 16-3 컬러 마스킹을 이용한 투명한 입체 개선|2017Graphics16_colormask]]
+
+
 -----------------------
 
 ##### 강의 참고 자료

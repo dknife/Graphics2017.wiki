@@ -177,6 +177,14 @@
 [[ 실습 16-3 컬러 마스킹을 이용한 투명한 입체 개선|2017Graphics16_colormask]]
 
 
+##### Stencil
+
+[[ 실습 17-1 간단한 스텐실|2017Graphics17_stencil]]
+
+[[ 실습 17-2 스텐실 거울|2017Graphics17_mirror]]
+
+[[ 실습 17-3 Stencil, buffer masking, blending, multi-texture|2017Graphics17_allinone]]
+
 -----------------------
 
 ##### 강의 참고 자료

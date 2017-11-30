@@ -225,7 +225,8 @@
 
 [강의 9 - 다중 텍스처](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Lec9_multitexture.pdf)
 
-[강의 10 - 프래그먼트](https://github.com/dknife/Graphics2017/blob/master/LectureNotes/Fragment%20Techniques.pptx)
+[강의 10 - 프래그먼트](https://github.com/dknife/Graphics2017/raw/master/LectureNotes/Fragment%20Techniques.pptx)
+
 ----------------
 
 

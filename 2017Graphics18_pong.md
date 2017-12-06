@@ -9,6 +9,7 @@ HEIGHT = 480
 PADDLEW = 10
 PADDLEH = 50
 
+
 def waitForKeyPress():
     for event in pygame.event.get(QUIT): # get all the QUIT events
         pygame.quit()
@@ -175,5 +176,4 @@ def main() :
 
 if __name__ == '__main__':
     main()
-
 ```

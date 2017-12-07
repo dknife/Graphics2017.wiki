@@ -2,14 +2,16 @@
 import pygame
 from pygame.locals import *
 from sys import *
-import random
+import math
 
 WIDTH = 1200
 HEIGHT = 640
 PADDLEW = 20
 PADDLEH = 80
-BORDERMARGIN = 50
+BALLSPEED = 300
+PADDLESPEED = 500
 
+BORDERMARGIN = 50
 
 def waitForKeyPress():
     for event in pygame.event.get(QUIT): # get all the QUIT events
@@ -40,7 +42,7 @@ def init() :
         pygame.display.update()
 
 def createObjects() :
-    global Background, Paddle1, Paddle2, PaddleLoc, PaddleSpeed, \
+    global Background, Paddle1, Paddle2, PaddleLoc,  \
         BallLoc, PlayerDirection, BallVelocity, Scores, imgBall
 
     # Creating 2 Paddles, a ball and background.
@@ -55,15 +57,14 @@ def createObjects() :
     # some definitions
     PaddleLoc = [[BORDERMARGIN, HEIGHT/2  - PADDLEH/2.],[WIDTH-BORDERMARGIN-PADDLEW, HEIGHT/2 - PADDLEH/2.]]
     BallLoc = [WIDTH/2-8, HEIGHT/2-8]
-    BallVelocity = [500., 500.]
-    PaddleSpeed = 600.
+    BallVelocity = [BALLSPEED, BALLSPEED]
     Scores = [0,0]
 
     imgBall = pygame.image.load("PokeBall.png")
 
 
 def displayGameStatus(score, ballLoc, paddleLoc1, paddleLoc2) :
-    global Background, Paddle1, Paddle2, Ball, imgBall
+    global Background, Paddle1, Paddle2, imgBall
     scoreText0 = Font.render(str(score[0]), True, (255, 255, 255))
     scoreText1 = Font.render(str(score[1]), True, (255, 255, 255))
     msg = Font.render(str(ballLoc[0])+","+str(ballLoc[1]), True, (255, 255, 255))
@@ -77,12 +78,20 @@ def displayGameStatus(score, ballLoc, paddleLoc1, paddleLoc2) :
     Screen.blit(msg, (WIDTH/2 - 200, 10))
     Screen.blit(imgBall,(ballLoc[0], ballLoc[1]))
 
+def setPlayer(y) :
+    global PaddleLoc
+    PaddleLoc[0][1] = y
+
 def processInput() :
     global PlayerDirection
 
     for event in pygame.event.get():
         if event.type == QUIT:
             exit()
+        if event.type == pygame.MOUSEMOTION:
+            position = [event.pos[0], event.pos[1]]
+            restrictPaddle(position)
+            setPlayer(position[1])
         if event.type == KEYDOWN:
             if event.key == K_ESCAPE:
                 pygame.quit()
@@ -110,7 +119,7 @@ def MovePlayerPaddle(loc, updown, speed, dt) :
     loc[1] += updown*speed*dt
 
 def MoveAI(loc, ballPos, speed, dt ):
-    PaddleMove = PaddleSpeed * dt
+    PaddleMove = PADDLESPEED * dt
 
     # AI of the computer.
     if ballPos[0] >= WIDTH/2.:
@@ -141,7 +150,7 @@ def collisionHandle(player, computer, ballLoc, ballVel, scores) :
             ballVel[0] = -ballVel[0]
 
     # player missed the ball?
-    if ballLoc[0] < BORDERMARGIN:
+    if ballLoc[0] < BORDERMARGIN+PADDLEW:
         scores[1] += 1
         ballLoc[0], ballLoc[1] = WIDTH / 2 - ballWidth / 2, HEIGHT / 2 - ballWidth / 2
         player[1] = HEIGHT/2-ballWidth/2
@@ -160,7 +169,7 @@ def collisionHandle(player, computer, ballLoc, ballVel, scores) :
 
 
 def main() :
-    global Background, Paddle1, Paddle2, PaddleLoc, PaddleSpeed, BallLoc, PlayerDirection, BallVelocity, Scores
+    global Background, Paddle1, Paddle2, PaddleLoc, BallLoc, PlayerDirection, BallVelocity, Scores
 
     init()
     createObjects()
@@ -177,9 +186,9 @@ def main() :
         dt = getTimeSincePreviousFrame(clock)
 
         MoveBall(BallLoc, BallVelocity, dt)
-        MovePlayerPaddle(PaddleLoc[0], PlayerDirection, PaddleSpeed, dt)
+        MovePlayerPaddle(PaddleLoc[0], PlayerDirection, PADDLESPEED, dt)
 
-        MoveAI(PaddleLoc[1], BallLoc, PaddleSpeed, dt)
+        MoveAI(PaddleLoc[1], BallLoc, PADDLESPEED, dt)
 
         restrictPaddle(PaddleLoc[0])
         restrictPaddle(PaddleLoc[1])

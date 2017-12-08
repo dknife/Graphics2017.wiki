@@ -193,11 +193,19 @@
 
 ###### 간단한 게임 만들기
 
+[[Step0|2017Graphics18_step0]]
+
 [[Step1|2017Graphics18_step1]]
+
 [[Step2|2017Graphics18_step2]]
+
 [[Step3|2017Graphics18_step3]]
+
 [[Step4|2017Graphics18_step4]]
+
 [[Step5|2017Graphics18_step5]]
+
+[[Step6|2017Graphics18_step6]]
 
 
 [[ 실습 18-1 간단한 게임|2017Graphics18_pong]]

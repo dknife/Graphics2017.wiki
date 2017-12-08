@@ -189,6 +189,8 @@
 
 [[ 실습 18-0 pyGame 기본코드|2017Graphics18_pygame]]
 
+[PokeBall.png](https://github.com/dknife/Graphics2017/blob/master/ExCode/pygame/PokeBall.png)
+
 [[ 실습 18-1 간단한 게임|2017Graphics18_pong]]
 
 -----------------------

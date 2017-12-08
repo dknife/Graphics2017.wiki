@@ -46,7 +46,7 @@ def init():
 
 def createObjects() :
     global Background, Paddle1, Paddle2, PaddleLoc,  \
-        BallLoc, PlayerDirection, BallVelocity, Scores, imgBall
+        BallLoc, BallVelocity, Scores, imgBall
 
     # Creating 2 Paddles, a ball and background.
     Background = pygame.Surface((WIDTH, HEIGHT))
@@ -95,7 +95,6 @@ def setPlayer(y) :
     PaddleLoc[0][1] = y
 
 def processInput() :
-    global PlayerDirection
 
     for event in pygame.event.get():
         if event.type == QUIT:

@@ -137,7 +137,7 @@ def collisionHandle(player, computer, ballLoc, ballVel, scores) :
             ballVel[0] = -ballVel[0]
 
     # player missed the ball?
-    if ballLoc[0] < BORDERMARGIN+PADDLEW:
+    if ballLoc[0] < BORDERMARGIN:
         scores[1] += 1
         ballLoc[0], ballLoc[1] = WIDTH / 2 - ballWidth / 2, HEIGHT / 2 - ballWidth / 2
         player[1] = HEIGHT/2-ballWidth/2

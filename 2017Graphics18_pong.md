@@ -4,10 +4,10 @@ from pygame.locals import *
 from sys import *
 import math
 
-WIDTH = 1200
+WIDTH = 640
 HEIGHT = 640
 PADDLEW = 16
-PADDLEH = 64
+PADDLEH = 80
 BALLSPEED = 300
 PADDLESPEED = 500
 

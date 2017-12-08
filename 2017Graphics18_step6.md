@@ -95,8 +95,6 @@ def setPlayer(y) :
     PaddleLoc[0][1] = y
 
 def processInput() :
-    global PlayerDirection
-
     for event in pygame.event.get():
         if event.type == QUIT:
             pygame.quit()

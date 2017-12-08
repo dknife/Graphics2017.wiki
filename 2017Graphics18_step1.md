@@ -47,7 +47,7 @@ def init():
 
 
 def main():
-    global Background, Paddle1, Paddle2, PaddleLoc, BallLoc, PlayerDirection, BallVelocity, Scores
+    global Background, Paddle1, Paddle2, PaddleLoc, BallLoc,BallVelocity, Scores
 
     init()
 

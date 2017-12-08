@@ -45,7 +45,7 @@ def init():
 
 def createObjects() :
     global Background, Paddle1, Paddle2, PaddleLoc,  \
-        BallLoc, PlayerDirection, BallVelocity, Scores, imgBall
+        BallLoc, BallVelocity, Scores, imgBall
 
     # Creating 2 Paddles, a ball and background.
     Background = pygame.Surface((WIDTH, HEIGHT))
@@ -84,7 +84,7 @@ def displayGameStatus(score, ballLoc, paddleLoc1, paddleLoc2):
 
 
 def main():
-    global Background, Paddle1, Paddle2, PaddleLoc, BallLoc, PlayerDirection, BallVelocity, Scores
+    global Background, Paddle1, Paddle2, PaddleLoc, BallLoc, BallVelocity, Scores
 
     init()
     createObjects()

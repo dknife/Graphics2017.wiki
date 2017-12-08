@@ -191,6 +191,15 @@
 
 [PokeBall.png](https://github.com/dknife/Graphics2017/blob/master/ExCode/pygame/PokeBall.png)
 
+###### 간단한 게임 만들기
+
+[[Step1|2017Graphics18_step1]]
+[[Step2|2017Graphics18_step2]]
+[[Step3|2017Graphics18_step3]]
+[[Step4|2017Graphics18_step4]]
+[[Step5|2017Graphics18_step5]]
+
+
 [[ 실습 18-1 간단한 게임|2017Graphics18_pong]]
 
 -----------------------
